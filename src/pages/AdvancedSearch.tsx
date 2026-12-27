@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
+import { CrossCell } from '../components/CrossCell'
+import { LocusLink } from '../components/LocusCard'
 import PutativeCell from '../components/PutativeCell'
 import { useSearchParams } from 'react-router-dom'
 import { ColumnDef } from '@tanstack/react-table'
@@ -81,6 +83,7 @@ function speciesMatches(fieldValue: string, selected: string): boolean {
 type Row = QTLRecord & { category: TraitCategory; sub_trait: string }
 
 const columns: ColumnDef<Row, any>[] = [
+  { accessorKey: 'id', header: 'ID', cell: ({ getValue }) => <LocusLink id={String(getValue())} /> },
   { accessorKey: 'species', header: 'Species' },
   { accessorKey: 'category', header: () => <GlossaryHeader label="Trait" term="trait" /> },
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },
@@ -99,6 +102,12 @@ const columns: ColumnDef<Row, any>[] = [
   },
 
   { accessorKey: 'pve', header: () => <GlossaryHeader label="PVE / R²" term="pve" /> },
+  {
+    accessorKey: 'cross',
+    header: () => <GlossaryHeader label="Cross" term="cross" />,
+    cell: ({ getValue }) => <CrossCell value={getValue()} />,
+  },
+  { accessorKey: 'population', header: () => <GlossaryHeader label="Population" term="population" /> },
   {
     accessorKey: 'candidate_gene',
     header: () => <GlossaryHeader label="Cand. Gene" term="candidate_gene" />,

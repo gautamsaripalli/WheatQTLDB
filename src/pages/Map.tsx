@@ -5,7 +5,7 @@ import { RotateCcw, Download, Image as ImageIcon, FileImage, Search, SlidersHori
 import PageHero from '../components/PageHero'
 import IdeogramMap from '../components/IdeogramMap'
 import CircosMap from '../components/CircosMap'
-import GeneticMap, { GeneticItem } from '../components/GeneticMap'
+import { CM_AXIS_MAX, GeneticItem } from '../components/GeneticMap'
 import AsyncBoundary from '../components/AsyncBoundary'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord, MetaQTLRecord, EpistaticRecord } from '../lib/types'
@@ -48,6 +48,29 @@ export default function Map() {
       return [{ id: r.id, chromosome: chr, cm: pos.point, trait: normalizeTrait(r), name: r.qtl_name || r.id, raw: r }]
     })
   }, [qtl.data, allItems])
+  // The linkage view draws the same ideogram in genetic coordinates: the identical chromosome
+  // bars, trait colours, density lane and hover, read in centimorgans. A linkage group is only as
+  // long as the furthest QTL mapped on it, so each bar is scaled to that rather than to an
+  // assembly length, and the two views are not laid over one another: cM and bp do not scale
+  // together along a chromosome.
+  const geneticAsItems = useMemo<MapItem[]>(
+    () => geneticItems.map((g) => ({
+      id: g.id, type: 'qtl' as const, chromosome: g.chromosome,
+      point: g.cm, trait: g.trait, name: g.name, raw: g.raw,
+    })),
+    [geneticItems],
+  )
+  const geneticLengths = useMemo(() => {
+    const out: Record<string, number> = {}
+    for (const g of geneticItems) {
+      if (g.cm > CM_AXIS_MAX) continue
+      out[g.chromosome] = Math.max(out[g.chromosome] ?? 0, g.cm)
+    }
+    // round each group up to a whole 25 cM so the bars end on a ruler tick
+    for (const k of Object.keys(out)) out[k] = Math.max(25, Math.ceil(out[k] / 25) * 25)
+    return out
+  }, [geneticItems])
+
   const links = useMemo(() => prepareEpistaticLinks(epi.data), [epi.data])
 
   // prepareItems/prepareEpistaticLinks only plot records with a genuine
@@ -405,12 +428,20 @@ export default function Map() {
               genomeColor={genomeColor}
             />
           ) : view === 'genetic' ? (
-            <GeneticMap
-              items={geneticItems}
+            <IdeogramMap
+              items={geneticAsItems}
+              showQTL={showQTL}
+              showMetaQTL={false}
               selectedTraits={selectedTraits}
               search={search}
               svgRef={svgRef}
+              compact={compact}
+              showLabels={showLabels}
+              showItemLabels={showItemLabels}
               genomeFilter={genomeFilter}
+              genomeColor={genomeColor}
+              unit="cM"
+              lengths={geneticLengths}
             />
           ) : (
             <CircosMap
