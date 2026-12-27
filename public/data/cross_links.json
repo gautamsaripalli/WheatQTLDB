@@ -1,0 +1,1315 @@
+{
+ "crosses": {
+  "W-7984\u00d7Opata 85": {
+   "parents": [
+    {
+     "name": "W-7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata 85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 43
+  },
+  "RE714 - Hardi": {
+   "parents": [
+    {
+     "name": "RE714",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hardi",
+     "node": "Hardi",
+     "found": true
+    }
+   ],
+   "records": 49
+  },
+  "RE9001 \u00d7\u2018Courtot-": {
+   "parents": [
+    {
+     "name": "RE9001",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "\u2018Courtot-",
+     "node": "Courtot",
+     "found": true
+    }
+   ],
+   "records": 22
+  },
+  "Strampelli - Huixianhong": {
+   "parents": [
+    {
+     "name": "Strampelli",
+     "node": "Strampelli",
+     "found": true
+    },
+    {
+     "name": "Huixianhong",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 23
+  },
+  "Zhou8425B/Chinese Spring": {
+   "parents": [
+    {
+     "name": "Zhou8425B",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 14
+  },
+  "Thatcher\u2019 \u00d7 411A": {
+   "parents": [
+    {
+     "name": "Thatcher\u2019",
+     "node": "Thatcher",
+     "found": true
+    },
+    {
+     "name": "411A",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 3
+  },
+  "Edward\u00d7KWS Montana": {
+   "parents": [
+    {
+     "name": "Edward",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "KWS Montana",
+     "node": "KWS Montana",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Renan \u00d7 Chinese Spring": {
+   "parents": [
+    {
+     "name": "Renan",
+     "node": "Renan",
+     "found": true
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 67
+  },
+  "Sumai 3 Xstrongfield Xblackbird X Chinese Spring": {
+   "parents": [
+    {
+     "name": "Sumai 3 Xstrongfield Xblackbird",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 10
+  },
+  "Triumph/25R51": {
+   "parents": [
+    {
+     "name": "Triumph",
+     "node": "Triumph",
+     "found": true
+    },
+    {
+     "name": "25R51",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 18
+  },
+  "W 7984/Opata85": {
+   "parents": [
+    {
+     "name": "W 7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "Einstein/Tubbs": {
+   "parents": [
+    {
+     "name": "Einstein",
+     "node": "Einstein",
+     "found": true
+    },
+    {
+     "name": "Tubbs",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 77
+  },
+  "Cutler/AC Barrie": {
+   "parents": [
+    {
+     "name": "Cutler",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "AC Barrie",
+     "node": "AC-Barrie",
+     "found": true
+    }
+   ],
+   "records": 34
+  },
+  "McNeal/Thatcher": {
+   "parents": [
+    {
+     "name": "McNeal",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Thatcher",
+     "node": "Thatcher",
+     "found": true
+    }
+   ],
+   "records": 79
+  },
+  "AC Barrie/Reeder": {
+   "parents": [
+    {
+     "name": "AC Barrie",
+     "node": "AC-Barrie",
+     "found": true
+    },
+    {
+     "name": "Reeder",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 7
+  },
+  "Halberd/Karl92": {
+   "parents": [
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    },
+    {
+     "name": "Karl92",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 26
+  },
+  "Pamier/Format": {
+   "parents": [
+    {
+     "name": "Pamier",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Format",
+     "node": "Format",
+     "found": true
+    }
+   ],
+   "records": 73
+  },
+  "Courtot/Chinese Spring": {
+   "parents": [
+    {
+     "name": "Courtot",
+     "node": "Courtot",
+     "found": true
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 25
+  },
+  "Renan/R\u00e9cital.": {
+   "parents": [
+    {
+     "name": "Renan",
+     "node": "Renan",
+     "found": true
+    },
+    {
+     "name": "R\u00e9cital.",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 8
+  },
+  "W-7984/Opata85": {
+   "parents": [
+    {
+     "name": "W-7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 12
+  },
+  "Renan/Recital": {
+   "parents": [
+    {
+     "name": "Renan",
+     "node": "Renan",
+     "found": true
+    },
+    {
+     "name": "Recital",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 12
+  },
+  "Trident/Molineux": {
+   "parents": [
+    {
+     "name": "Trident",
+     "node": "TRIDENT",
+     "found": true
+    },
+    {
+     "name": "Molineux",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 23
+  },
+  "Chinese Spring/st. Rumania": {
+   "parents": [
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    },
+    {
+     "name": "st. Rumania",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 18
+  },
+  "XX86/Flair": {
+   "parents": [
+    {
+     "name": "XX86",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Flair",
+     "node": "Flair",
+     "found": true
+    }
+   ],
+   "records": 57
+  },
+  "Spark/Rialto": {
+   "parents": [
+    {
+     "name": "Spark",
+     "node": "Spark",
+     "found": true
+    },
+    {
+     "name": "Rialto",
+     "node": "Rialto",
+     "found": true
+    }
+   ],
+   "records": 84
+  },
+  "Charger/Badger": {
+   "parents": [
+    {
+     "name": "Charger",
+     "node": "Charger",
+     "found": true
+    },
+    {
+     "name": "Badger",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 21
+  },
+  "Avalon/Cadenza": {
+   "parents": [
+    {
+     "name": "Avalon",
+     "node": "Avalon",
+     "found": true
+    },
+    {
+     "name": "Cadenza",
+     "node": "Cadenza",
+     "found": true
+    }
+   ],
+   "records": 67
+  },
+  "Savannah/Rialto": {
+   "parents": [
+    {
+     "name": "Savannah",
+     "node": "Savannah",
+     "found": true
+    },
+    {
+     "name": "Rialto",
+     "node": "Rialto",
+     "found": true
+    }
+   ],
+   "records": 31
+  },
+  "AC Barrie/Cutler": {
+   "parents": [
+    {
+     "name": "AC Barrie",
+     "node": "AC-Barrie",
+     "found": true
+    },
+    {
+     "name": "Cutler",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 7
+  },
+  "Beaver/Soissons": {
+   "parents": [
+    {
+     "name": "Beaver",
+     "node": "Beaver",
+     "found": true
+    },
+    {
+     "name": "Soissons",
+     "node": "Soissons",
+     "found": true
+    }
+   ],
+   "records": 21
+  },
+  "Opata 85/Synthetic hexaploid W7984 (RIL)": {
+   "parents": [
+    {
+     "name": "Opata 85",
+     "node": "Opata-85",
+     "found": true
+    },
+    {
+     "name": "Synthetic hexaploid W7984 (RIL)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 3
+  },
+  "Len x helberd": {
+   "parents": [
+    {
+     "name": "Len",
+     "node": "Len",
+     "found": true
+    },
+    {
+     "name": "helberd",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 19
+  },
+  "W7984 x Opata85": {
+   "parents": [
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 52
+  },
+  "Spark/Rialto (DH)": {
+   "parents": [
+    {
+     "name": "Spark",
+     "node": "Spark",
+     "found": true
+    },
+    {
+     "name": "Rialto (DH)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 5
+  },
+  "Chinese Spring/Mironovskaya 808": {
+   "parents": [
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    },
+    {
+     "name": "Mironovskaya 808",
+     "node": "Mironovskaya-808",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "Halberd x Karl92": {
+   "parents": [
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    },
+    {
+     "name": "Karl92",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 49
+  },
+  "Halberd x Karl 92": {
+   "parents": [
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    },
+    {
+     "name": "Karl 92",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 27
+  },
+  "Karl92 \u00d7 Halberd": {
+   "parents": [
+    {
+     "name": "Karl92",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    }
+   ],
+   "records": 12
+  },
+  "Cutter x Halberd": {
+   "parents": [
+    {
+     "name": "Cutter",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    }
+   ],
+   "records": 14
+  },
+  "Scout/Gladius": {
+   "parents": [
+    {
+     "name": "Scout",
+     "node": "Scout",
+     "found": true
+    },
+    {
+     "name": "Gladius",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 37
+  },
+  "Scout/Mace": {
+   "parents": [
+    {
+     "name": "Scout",
+     "node": "Scout",
+     "found": true
+    },
+    {
+     "name": "Mace",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 51
+  },
+  "W7984/Opata 85": {
+   "parents": [
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata 85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 12
+  },
+  "Spark X Rialto winter wheat": {
+   "parents": [
+    {
+     "name": "Spark",
+     "node": "Spark",
+     "found": true
+    },
+    {
+     "name": "Rialto winter wheat",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 21
+  },
+  "Chinese Spring X Chinese Spnng (Synthetic 6A)": {
+   "parents": [
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    },
+    {
+     "name": "Chinese Spnng (Synthetic 6A)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Zhou 8425B/Chinese Spring": {
+   "parents": [
+    {
+     "name": "Zhou 8425B",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 14
+  },
+  "Paragon/WATDE0021": {
+   "parents": [
+    {
+     "name": "Paragon",
+     "node": "Paragon",
+     "found": true
+    },
+    {
+     "name": "WATDE0021",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 11
+  },
+  "Paragon/WATDE0032": {
+   "parents": [
+    {
+     "name": "Paragon",
+     "node": "Paragon",
+     "found": true
+    },
+    {
+     "name": "WATDE0032",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 15
+  },
+  "Paragon/WATDE0038": {
+   "parents": [
+    {
+     "name": "Paragon",
+     "node": "Paragon",
+     "found": true
+    },
+    {
+     "name": "WATDE0038",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 9
+  },
+  "W7984 x Opata 85": {
+   "parents": [
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata 85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 5
+  },
+  "T. polonicum x T. turgidum": {
+   "parents": [
+    {
+     "name": "T. polonicum",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "T. turgidum",
+     "node": "T. turgidum",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "W7984/Opata85": {
+   "parents": [
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    }
+   ],
+   "records": 138
+  },
+  "Frontana/INIA 66": {
+   "parents": [
+    {
+     "name": "Frontana",
+     "node": "Frontana",
+     "found": true
+    },
+    {
+     "name": "INIA 66",
+     "node": "INIA-66",
+     "found": true
+    }
+   ],
+   "records": 6
+  },
+  "Savannah/Senat": {
+   "parents": [
+    {
+     "name": "Savannah",
+     "node": "Savannah",
+     "found": true
+    },
+    {
+     "name": "Senat",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 4
+  },
+  "Arina/Riband": {
+   "parents": [
+    {
+     "name": "Arina",
+     "node": "Arina",
+     "found": true
+    },
+    {
+     "name": "Riband",
+     "node": "Riband",
+     "found": true
+    }
+   ],
+   "records": 5
+  },
+  "Zhou8425B/ChineseSpring": {
+   "parents": [
+    {
+     "name": "Zhou8425B",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "ChineseSpring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 47
+  },
+  "Roelfs F2007 X Hong Hua Mai/. ../Blouk #1": {
+   "parents": [
+    {
+     "name": "Roelfs F2007",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Hong Hua Mai",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": ". ..",
+     "node": "?",
+     "found": true
+    },
+    {
+     "name": "Blouk #1",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 4
+  },
+  "Sonora/CbdeM": {
+   "parents": [
+    {
+     "name": "Sonora",
+     "node": "Sonora",
+     "found": true
+    },
+    {
+     "name": "CbdeM",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 20
+  },
+  "Sonora/Foisy": {
+   "parents": [
+    {
+     "name": "Sonora",
+     "node": "Sonora",
+     "found": true
+    },
+    {
+     "name": "Foisy",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 10
+  },
+  "Paragon \u00d7 (Watkins34, Watkins141, Watkins216, Watkins223, Watkins254, Watkins264, Watkins273, Watkins291, Watkins292, Watkins299, Watkins349, Watkins396, Watkins397, Watkins398, Watkins420, Watkins546, Watkins566, Watkins685, Watkins811, BAJ, CIMCOG 47, CIMCOG 49, Wylakatchem, PFAU)": {
+   "parents": [
+    {
+     "name": "Paragon",
+     "node": "Paragon",
+     "found": true
+    },
+    {
+     "name": "(Watkins34, Watkins141, Watkins216, Watkins223, Watkins254, Watkins264, Watkins273, Watkins291, Watkins292, Watkins299, Watkins349, Watkins396, Watkins397, Watkins398, Watkins420, Watkins546, Watkins566, Watkins685, Watkins811, BAJ, CIMCOG 47, CIMCOG 49, Wylakatchem, PFAU)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 26
+  },
+  "Trident x Molineux": {
+   "parents": [
+    {
+     "name": "Trident",
+     "node": "TRIDENT",
+     "found": true
+    },
+    {
+     "name": "Molineux",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 6
+  },
+  "Sentry - Kyle": {
+   "parents": [
+    {
+     "name": "Sentry",
+     "node": "Sentry",
+     "found": true
+    },
+    {
+     "name": "Kyle",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 9
+  },
+  "History - Rubens": {
+   "parents": [
+    {
+     "name": "History",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Rubens",
+     "node": "Rubens",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "RL4137 - Timglen (RILs) Boxer - Soleil (DH lines)": {
+   "parents": [
+    {
+     "name": "RL4137",
+     "node": "RL-4137",
+     "found": true
+    },
+    {
+     "name": "Timglen (RILs) Boxer",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Soleil (DH lines)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 3
+  },
+  "Zenkouji-komugi - Chinese spring": {
+   "parents": [
+    {
+     "name": "Zenkouji-komugi",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "Cranbrook - Halberd": {
+   "parents": [
+    {
+     "name": "Cranbrook",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Cascade - AUS1408": {
+   "parents": [
+    {
+     "name": "Cascade",
+     "node": "CASCADE",
+     "found": true
+    },
+    {
+     "name": "AUS1408",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Roblin/RL4137": {
+   "parents": [
+    {
+     "name": "Roblin",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "RL4137",
+     "node": "RL-4137",
+     "found": true
+    }
+   ],
+   "records": 7
+  },
+  "Pasban90/Frontana": {
+   "parents": [
+    {
+     "name": "Pasban90",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Frontana",
+     "node": "Frontana",
+     "found": true
+    }
+   ],
+   "records": 36
+  },
+  "Cranbrook/Halberd": {
+   "parents": [
+    {
+     "name": "Cranbrook",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Halberd",
+     "node": "Halberd",
+     "found": true
+    }
+   ],
+   "records": 17
+  },
+  "Renan x Recital": {
+   "parents": [
+    {
+     "name": "Renan",
+     "node": "Renan",
+     "found": true
+    },
+    {
+     "name": "Recital",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 15
+  },
+  "Robigus \u00d7 Claire": {
+   "parents": [
+    {
+     "name": "Robigus",
+     "node": "Robigus",
+     "found": true
+    },
+    {
+     "name": "Claire",
+     "node": "Claire",
+     "found": true
+    }
+   ],
+   "records": 20
+  },
+  "Avalon \u00d7 Cadenza (A \u00d7 C)": {
+   "parents": [
+    {
+     "name": "Avalon",
+     "node": "Avalon",
+     "found": true
+    },
+    {
+     "name": "Cadenza (A",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "C)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 16
+  },
+  "Hereward X Malacca": {
+   "parents": [
+    {
+     "name": "Hereward",
+     "node": "Hereward",
+     "found": true
+    },
+    {
+     "name": "Malacca",
+     "node": "Malacca",
+     "found": true
+    }
+   ],
+   "records": 7
+  },
+  "Malacca/Charger": {
+   "parents": [
+    {
+     "name": "Malacca",
+     "node": "Malacca",
+     "found": true
+    },
+    {
+     "name": "Charger",
+     "node": "Charger",
+     "found": true
+    }
+   ],
+   "records": 9
+  },
+  "Rye Selection 111/Chinese Spring": {
+   "parents": [
+    {
+     "name": "Rye Selection 111",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 80
+  },
+  "Rye Selection 111 - Chinese Spring": {
+   "parents": [
+    {
+     "name": "Rye Selection 111",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 21
+  },
+  "Opata 85/W-7984": {
+   "parents": [
+    {
+     "name": "Opata 85",
+     "node": "Opata-85",
+     "found": true
+    },
+    {
+     "name": "W-7984",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 18
+  },
+  "Rye Selection111/Chinese Spring": {
+   "parents": [
+    {
+     "name": "Rye Selection111",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "Opata85/W7984": {
+   "parents": [
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    },
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 50
+  },
+  "Rye Selection111-\u00d7 Chinese Spring": {
+   "parents": [
+    {
+     "name": "Rye Selection111-",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese Spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 9
+  },
+  "Rye selection111 X Chinese spring": {
+   "parents": [
+    {
+     "name": "Rye selection111",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Chinese spring",
+     "node": "Chinese Spring",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Opata85 \u00d7 W7984": {
+   "parents": [
+    {
+     "name": "Opata85",
+     "node": "Opata-85",
+     "found": true
+    },
+    {
+     "name": "W7984",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 75
+  },
+  "Pasban 90 X Frontana": {
+   "parents": [
+    {
+     "name": "Pasban 90",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Frontana",
+     "node": "Frontana",
+     "found": true
+    }
+   ],
+   "records": 26
+  },
+  "Frontana X Pasban 90": {
+   "parents": [
+    {
+     "name": "Frontana",
+     "node": "Frontana",
+     "found": true
+    },
+    {
+     "name": "Pasban 90",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 61
+  },
+  "Capo/SVP-72017 X SVP-72017/Capo": {
+   "parents": [
+    {
+     "name": "Capo",
+     "node": "Capo",
+     "found": true
+    },
+    {
+     "name": "SVP-72017",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "SVP-72017",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Capo",
+     "node": "Capo",
+     "found": true
+    }
+   ],
+   "records": 6
+  }
+ },
+ "n_crosses_seen": 1786,
+ "n_crosses_linked": 85,
+ "n_parents": 2919,
+ "n_resolved": 98,
+ "coverage_percent": 3.4,
+ "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
+}

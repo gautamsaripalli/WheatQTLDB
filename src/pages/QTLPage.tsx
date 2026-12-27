@@ -9,6 +9,7 @@ import MarkerCell from '../components/MarkerCell'
 import ExpressionLink from '../components/ExpressionLink'
 import { normalizeTrait } from '../lib/map'
 import CandidateGeneCell from '../components/CandidateGeneCell'
+import { CrossCell } from '../components/CrossCell'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 import { referenceUrl } from '../lib/externalLinks'
@@ -34,6 +35,12 @@ const columns: ColumnDef<QTLRecord, any>[] = [
 
   { accessorKey: 'pve', header: () => <GlossaryHeader label="PVE / R²" term="pve" /> },
   {
+    accessorKey: 'cross',
+    header: () => <GlossaryHeader label="Cross" term="cross" />,
+    cell: ({ getValue }) => <CrossCell value={getValue()} />,
+  },
+  { accessorKey: 'population', header: () => <GlossaryHeader label="Population" term="population" /> },
+  {
     accessorKey: 'candidate_gene',
     header: () => <GlossaryHeader label="Cand. Gene" term="candidate_gene" />,
     cell: ({ getValue }) => <CandidateGeneCell value={getValue()} />,
@@ -43,8 +50,6 @@ const columns: ColumnDef<QTLRecord, any>[] = [
     cell: ({ row }) => <PutativeCell id={row.original.id} />,
   },
   { accessorKey: 'method', header: () => <GlossaryHeader label="Method" term="method" /> },
-  { accessorKey: 'cross', header: () => <GlossaryHeader label="Cross" term="cross" /> },
-  { accessorKey: 'population', header: () => <GlossaryHeader label="Population" term="population" /> },
   {
     accessorKey: 'reference',
     header: 'Reference',

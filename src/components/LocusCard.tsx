@@ -7,6 +7,7 @@
  * Opened with openLocus('SQ00123') from any table, and deep-linkable as ?locus=SQ00123.
  */
 import { useEffect, useMemo, useState } from 'react'
+import { CrossCell } from './CrossCell'
 import { Link } from 'react-router-dom'
 import { ExternalLink, Flame, X } from 'lucide-react'
 import { loadCSV } from '../lib/csv'
@@ -160,7 +161,17 @@ function Card({ id, onClose }: { id: string; onClose: () => void }) {
           <h4 className="text-xs font-bold uppercase tracking-wide text-wheat-500">What the study found</h4>
           <dl className="mt-1">
             <Row label="Method">{r.method || <span className="text-wheat-400">—</span>}</Row>
-            <Row label="Population">{[r.cross, r.population].filter(Boolean).join(' · ') || <span className="text-wheat-400">—</span>}</Row>
+            <Row label="Population">
+              {r.cross || r.population ? (
+                <span className="inline-flex flex-wrap items-center gap-1">
+                  {r.cross && <CrossCell value={r.cross} />}
+                  {r.cross && r.population && <span className="text-wheat-400">·</span>}
+                  {r.population && <span>{r.population}</span>}
+                </span>
+              ) : (
+                <span className="text-wheat-400">—</span>
+              )}
+            </Row>
             <Row label="PVE / R²">{r.pve ? `${r.pve}` : <span className="text-wheat-400">—</span>}</Row>
             <Row label="Treatment">{r.treatment || <span className="text-wheat-400">—</span>}</Row>
             <Row label="Reported candidate">{r.candidate_gene
