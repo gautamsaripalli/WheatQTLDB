@@ -34,10 +34,8 @@ jobs:
             any::htmltools
       - name: Build
         env:
-          # Project page at https://gautamsaripalli.github.io/WheatQTLDB/.
-          # If the custom domain is moved to this repository, add public/CNAME
-          # back and set VITE_BASE to /.
-          VITE_BASE: /WheatQTLDB/
+          # Served from the custom domain's root (see public/CNAME).
+          VITE_BASE: /
         run: npm run build
       - name: SPA fallback (copy index.html -> 404.html)
         run: cp dist/index.html dist/404.html
