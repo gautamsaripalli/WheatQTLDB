@@ -99,7 +99,7 @@ export default function Home() {
         <img src={heroImg} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/75 to-white" />
         <div className="relative mx-auto flex max-w-3xl flex-col items-center px-4 pb-12 pt-16 text-center sm:pt-24">
-          <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-mark.svg`} alt="" className="mb-5 h-16 w-16 rounded-2xl shadow-lg shadow-green-900/20 ring-4 ring-white animate-fade-up" />
+          <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="mb-5 h-24 w-auto animate-fade-up" />
           <span className="badge animate-fade-up">
             <span className="mr-1 inline-flex h-2 w-2 rounded-full bg-green-600" />
             Version 3.0 · curated from the published literature

@@ -70,11 +70,8 @@ export default function Layout({ children }: { children: ReactNode }) {
         <div className="h-1 bg-gradient-to-r from-green-800 via-amber-400 to-green-700" />
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5">
           <Link to="/" className="group flex shrink-0 items-center gap-2.5" aria-label="WheatQTLdb home">
-            <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-mark.svg`} alt="" className="h-9 w-9 rounded-[10px] shadow-sm transition group-hover:scale-105" />
-            <div className="leading-none">
-              <div className="font-serif text-[1.35rem] font-bold tracking-tight text-wheat-900">Wheat<span className="text-amber-600">QTL</span><span className="text-green-700">db</span></div>
-              <div className="mt-1 text-[9.5px] font-medium uppercase tracking-[0.22em] text-wheat-500">v3.0 · curated wheat QTL</div>
-            </div>
+            <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-12 w-auto" />
+            <span className="rounded border border-wheat-200 px-1.5 text-[11px] font-semibold text-wheat-600">v3.0</span>
           </Link>
           <nav className="hidden min-w-0 items-center gap-0.5 lg:flex xl:gap-1">
             {MAIN.map((n) => (
