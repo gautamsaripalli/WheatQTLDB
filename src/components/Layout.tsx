@@ -3,6 +3,7 @@ import { NavLink, Link, useLocation } from 'react-router-dom'
 import { Menu, X, Search, ChevronDown } from 'lucide-react'
 import { ExprDialogHost } from './ExprProfile'
 import { LocusDialogHost } from './LocusCard'
+import Consortium from './Consortium'
 
 // Every page is reachable from the bar: the ones people open daily sit in it, and the rest are
 // grouped under the heading they belong to, so the row cannot overflow on a laptop screen. The
@@ -152,14 +153,13 @@ export default function Layout({ children }: { children: ReactNode }) {
       <ExprDialogHost />
       <LocusDialogHost />
 
-      <footer className="footer-dark mt-16 bg-[#0d2818] pt-12 text-sm text-green-50/80">
+      <div className="mt-16"><Consortium /></div>
+
+      <footer className="footer-dark bg-[#0d2818] pt-12 text-sm text-green-50/80">
         <div className="-mt-12 mb-10 h-1 bg-gradient-to-r from-green-800 via-amber-400 to-green-700" />
         <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:grid-cols-2 lg:grid-cols-5">
           <div>
-            <div className="flex items-center gap-2.5">
-              <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-mark.svg`} alt="" className="h-9 w-9 rounded-[10px]" />
-              <span className="font-serif text-xl font-bold text-white">Wheat<span className="text-amber-300">QTL</span>db</span>
-            </div>
+            <span className="inline-block rounded-lg bg-white px-3 py-2"><img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-10 w-auto" loading="lazy" /></span>
             <p className="mt-3 text-xs leading-relaxed text-green-50/70">
               An open-access, manually curated reference of published wheat QTL, MetaQTL, epistatic-QTL and
               candidate-gene records.
