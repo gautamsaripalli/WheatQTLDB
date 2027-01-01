@@ -72,7 +72,6 @@ export default function Layout({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5">
           <Link to="/" className="group flex shrink-0 items-center gap-2.5" aria-label="WheatQTLdb home">
             <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-12 w-auto" />
-            <span className="rounded border border-wheat-200 px-1.5 text-[11px] font-semibold text-wheat-600">v3.0</span>
           </Link>
           <nav className="hidden min-w-0 items-center gap-0.5 lg:flex xl:gap-1">
             {MAIN.map((n) => (

@@ -99,14 +99,13 @@ export default function Home() {
         <img src={heroImg} alt="" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/75 to-white" />
         <div className="relative mx-auto flex max-w-3xl flex-col items-center px-4 pb-12 pt-16 text-center sm:pt-24">
-          <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="mb-5 h-24 w-auto animate-fade-up" />
+          <h1 className="mb-6 animate-fade-up">
+            <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-auto w-[20rem] max-w-full sm:w-[30rem]" />
+          </h1>
           <span className="badge animate-fade-up">
             <span className="mr-1 inline-flex h-2 w-2 rounded-full bg-green-600" />
-            Version 3.0 · curated from the published literature
+            Curated from the published literature
           </span>
-          <h1 className="mt-6 font-serif text-5xl font-bold leading-[1.05] tracking-tight text-wheat-900 sm:text-7xl animate-fade-up" style={{ animationDelay: '.05s' }}>
-            Wheat<span className="text-amber-600">QTL</span><span className="text-green-700">db</span> <span className="align-top text-2xl font-semibold text-wheat-500 sm:text-3xl">V3.0</span>
-          </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-wheat-800 animate-fade-up" style={{ animationDelay: '.1s' }}>
             A manually curated, open-access database of <strong className="text-wheat-900">QTL</strong>,{' '}
             <strong className="text-wheat-900">MetaQTL</strong> and{' '}
