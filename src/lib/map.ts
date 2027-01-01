@@ -506,6 +506,18 @@ export function isMultiTraitQTL(record: Pick<QTLRecord, 'parameter' | 'multi_tra
   return String((record as QTLRecord).multi_trait ?? '').toLowerCase() === 'yes'
 }
 
+/**
+ * Trait category of a curated multi-trait record: the trait of the curators'
+ * file it came from, ignoring the co-mapped parameters. normalizeTrait() reads
+ * the parameters too, so a drought locus that also affects grain yield counts
+ * as Yield there; in a list of multi-trait QTL that split the 1,204 drought
+ * loci over Drought (640), Yield and Quality.
+ */
+export function multiTraitRecord<T extends { trait?: string }>(r: T): T & { category: TraitCategory; sub_trait: string } {
+  const byFile = { trait: r.trait }
+  return { ...r, category: normalizeTrait(byFile), sub_trait: normalizeSubTrait(byFile) ?? '' }
+}
+
 /** Distinct locus x study key - the same locus reported for several traits is
  *  several records but ONE locus, which is what a "how many QTL" headline
  *  should reflect. */

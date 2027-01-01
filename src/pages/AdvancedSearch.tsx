@@ -22,7 +22,7 @@ import { columns as geneColumns } from './CandidateGenesPage'
 import { TraitCategory } from '../lib/map'
 import { referenceUrl } from '../lib/externalLinks'
 import { TRAIT_CATEGORIES, TRAIT_SUBCATEGORIES, TRAIT_MAJOR_CLASSES, TRAIT_HIERARCHY,
-  normalizeTrait, normalizeSubTrait, normalizeSpecies, isMultiTraitQTL, majorClassOf } from '../lib/map'
+  normalizeTrait, normalizeSubTrait, normalizeSpecies, isMultiTraitQTL, multiTraitRecord, majorClassOf } from '../lib/map'
 
 interface Filters {
   q: string
@@ -207,8 +207,12 @@ export default function AdvancedSearch() {
   }, [f, setParams])
 
   const data = useMemo<Row[]>(
-    () => records.map((r) => ({ ...r, category: normalizeTrait(r), sub_trait: normalizeSubTrait(r) ?? '' })),
-    [records]
+    // With "Multi-trait only" on, a locus counts under the curators' trait for
+    // it, so the counts agree with the Multi-trait page.
+    () => records.map((r) => f.multiTraitOnly && isMultiTraitQTL(r)
+      ? multiTraitRecord(r)
+      : { ...r, category: normalizeTrait(r), sub_trait: normalizeSubTrait(r) ?? '' }),
+    [records, f.multiTraitOnly]
   )
 
   const speciesOpts = useMemo(() => uniqueSpecies(data, 'species'), [data])
