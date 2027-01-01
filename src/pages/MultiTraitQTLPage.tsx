@@ -149,6 +149,11 @@ export default function MultiTraitQTLPage() {
               Trait category is the curators' file the locus comes from. For co-mapped loci of every other trait, open
               the <em>Co-mapped within studies</em> tab.
             </p>
+            <p className="mb-4 text-sm text-wheat-600">
+              The curators' drought tolerance file lists 1,279 multi-trait entries. Of these, 75 repeat another entry
+              exactly (same study, locus, position and traits; all from one 2024 study), so each is shown once here,
+              giving 1,204 drought records.
+            </p>
             <DataTable data={multiTrait} columns={columns} filename="wheatqtldb_multitrait_qtl.csv" />
           </>
         ) : (

@@ -40,12 +40,12 @@ const facultyLeads: Member[] = [
   { name: 'PK Gupta', role: 'Hony. Emeritus Professor & INSA Senior Scientist', affiliation: 'CCS University, Meerut', email: 'pkgupta36@gmail.com' },
   { name: 'Sachin Rustgi', role: 'Associate Professor', affiliation: 'Clemson University, USA' },
   { name: 'Harindra Singh Balyan', role: 'Hony. Emeritus Professor & INSA Senior Scientist', affiliation: 'CCS University, Meerut', email: 'hsbalyan@gmail.com' },
-  { name: 'Shailendra Sharma', role: 'Professor & Head', affiliation: 'CCS University, Meerut' },
-  { name: 'Pradeep Kumar Sharma', role: 'Professor', affiliation: 'CCS University, Meerut' },
+  { name: 'Shailendra Sharma', role: 'Professor', affiliation: 'CCS University, Meerut' },
+  { name: 'Pradeep Kumar Sharma', role: 'Professor & Head', affiliation: 'CCS University, Meerut' },
   { name: 'Shailendra S Gaurav', role: 'Professor', affiliation: 'CCS University, Meerut' },
-  { name: 'Rahul Kumar', role: 'Associate Professor', affiliation: 'CCS University, Meerut' },
+  { name: 'Rahul Kumar', role: 'Professor', affiliation: 'CCS University, Meerut' },
   { name: 'Dharmendra Pratap', role: 'Associate Professor', affiliation: 'CCS University, Meerut' },
-  { name: 'Sachin Kumar', role: 'Assistant Professor', affiliation: 'CCS University, Meerut' },
+  { name: 'Sachin Kumar', role: 'Associate Professor', affiliation: 'CCS University, Meerut' },
   { name: 'Vinay Pawar', role: 'Assistant Professor', affiliation: 'CCS University, Meerut' },
 ]
 
