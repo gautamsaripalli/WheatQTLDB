@@ -25,6 +25,10 @@ body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
 .dark { color: #fbf7ef; }
 
 @keyframes fade-up { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: translateY(0) } }
+/* wheat on the home page; still when the visitor asks for reduced motion */
+@keyframes sway { from { transform: rotate(-1deg) } to { transform: rotate(1deg) } }
+.wheat-sway { animation: sway 4s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .wheat-sway { animation: none; } }
 @keyframes grain-grow { from { transform: scaleY(.6); opacity: 0 } to { transform: scaleY(1); opacity: 1 } }
 
 @layer utilities {

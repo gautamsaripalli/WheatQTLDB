@@ -9,6 +9,7 @@ import NewsList from '../components/NewsList'
 import { useNews } from '../lib/news'
 import { normalizeTrait, normalizeSpecies, isMultiTraitQTL, TRAIT_MAJOR_CLASSES, majorClassOf } from '../lib/map'
 import MiniIdeogram from '../components/MiniIdeogram'
+import WheatField from '../components/WheatField'
 
 // Entry points into the Search page. A tile names either a main trait of the
 // curators' trait table or one sub-category of it; the dot colour is that
@@ -32,8 +33,6 @@ const TOOLS = [
   { to: '/data/multi-trait', icon: GitMerge, title: 'Multi-trait QTL', text: 'Pleiotropic loci: curated multi-trait QTL and loci co-mapped for several traits within the same study.' },
   { to: '/downloads', icon: Download, title: 'Downloads', text: 'Every table as CSV — QTL, MetaQTL, epistatic pairs, hotspots, expression — for R, Python or Excel.' },
 ]
-
-const heroImg = `${import.meta.env.BASE_URL}images/wheat-aerial-field.jpg`
 
 const isMainTrait = (name: string) => (TRAIT_MAJOR_CLASSES as readonly string[]).includes(name)
 
@@ -93,27 +92,19 @@ export default function Home() {
     <div className="space-y-14">
       {/* HERO */}
       <section className="relative mx-[calc(50%-50vw)] -mt-8 overflow-hidden border-b border-wheat-200 bg-white">
-        {/* Field photograph behind the hero. The wash over it is heavy enough
-            for the text to keep its contrast, and fades to white at the bottom
-            so the counts sit on a clean surface. */}
-        <img src={heroImg} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/75 to-white" />
-        <div className="relative mx-auto flex max-w-3xl flex-col items-center px-4 pb-12 pt-16 text-center sm:pt-24">
-          <h1 className="mb-6 animate-fade-up">
-            <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-auto w-[20rem] max-w-full sm:w-[30rem]" />
+        <WheatField counts={stats.traits} loading={qtl.loading} href={traitSearchHref}>
+          <h1 className="flex items-center gap-3 animate-fade-up">
+            <img src={`${import.meta.env.BASE_URL}images/logos/wheatqtldb-logo.png`} alt="WheatQTLdb" className="h-auto w-[17rem] min-w-0 sm:w-[24rem]" />
+            <span className="mt-8 rounded-md border border-[#06234a]/40 px-2 py-0.5 text-sm font-semibold text-[#06234a] sm:mt-12 sm:text-base">v3.0</span>
           </h1>
-          <span className="badge animate-fade-up">
-            <span className="mr-1 inline-flex h-2 w-2 rounded-full bg-green-600" />
-            Curated from the published literature
-          </span>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-wheat-800 animate-fade-up" style={{ animationDelay: '.1s' }}>
+          <p className="mt-4 text-base leading-relaxed text-wheat-800 animate-fade-up sm:text-[17px]" style={{ animationDelay: '.1s' }}>
             A manually curated, open-access database of <strong className="text-wheat-900">QTL</strong>,{' '}
             <strong className="text-wheat-900">MetaQTL</strong> and{' '}
             <strong className="text-wheat-900">epistatic QTL</strong> in <em>Triticum aestivum</em> and seven
-            related wheat species.
+            related wheat species. Pick a trait on the field, or search.
           </p>
 
-          <form onSubmit={onSearch} className="mt-9 flex w-full max-w-xl items-center gap-2 rounded-2xl border border-wheat-300 bg-white p-2 shadow-sm transition focus-within:border-green-600 focus-within:shadow-md animate-fade-up" style={{ animationDelay: '.15s' }}>
+          <form onSubmit={onSearch} className="mt-6 flex w-full max-w-xl items-center gap-2 rounded-2xl border border-wheat-300 bg-white p-2 shadow-sm transition focus-within:border-green-600 focus-within:shadow-md animate-fade-up" style={{ animationDelay: '.15s' }}>
             <Search className="ml-2 h-5 w-5 flex-shrink-0 text-wheat-500" />
             <input
               value={q}
@@ -127,7 +118,7 @@ export default function Home() {
             </button>
           </form>
 
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs text-wheat-600 animate-fade-up" style={{ animationDelay: '.2s' }}>
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-wheat-700 animate-fade-up" style={{ animationDelay: '.2s' }}>
             <span>Try</span>
             {['Drought', 'Rht-B1', 'Fhb1', '6A:580-590 Mb', 'TraesCS2B02G008900', 'epistasis'].map((t) => (
               <button
@@ -140,17 +131,17 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-2 animate-fade-up" style={{ animationDelay: '.25s' }}>
+          <div className="mt-5 flex flex-wrap items-center gap-2 animate-fade-up" style={{ animationDelay: '.25s' }}>
             <Link to="/data" className="btn-primary"><Database className="h-4 w-4" /> Browse data</Link>
             <Link to="/statistics" className="btn"><BarChart3 className="h-4 w-4" /> Statistics</Link>
             <Link to="/map" className="btn"><Layers className="h-4 w-4" /> Genome map</Link>
             <Link to="/tutorial" className="btn"><BookOpen className="h-4 w-4" /> User guide</Link>
           </div>
-        </div>
+        </WheatField>
 
         {/* Live counts, read from the data files */}
-        <div className="relative mx-auto max-w-5xl px-4 pb-12">
-          <dl className="grid grid-cols-2 divide-wheat-200 overflow-hidden rounded-2xl border border-wheat-200 bg-white shadow-[0_12px_40px_-20px_rgba(22,101,52,0.35)] sm:grid-cols-5 sm:divide-x">
+        <div className="bg-[#06234a] px-4 pb-10 pt-4">
+          <dl className="mx-auto grid max-w-5xl grid-cols-2 divide-wheat-200 overflow-hidden rounded-2xl border border-wheat-200 bg-white shadow-[0_12px_40px_-20px_rgba(22,101,52,0.35)] sm:grid-cols-5 sm:divide-x">
             <Stat label="QTL / MTA records" value={stats.qtl} loading={qtl.loading} to="/data/qtl" />
             <Stat label="MetaQTLs" value={stats.mqtl} loading={mqtl.loading} to="/data/metaqtl" />
             <Stat label="Epistatic QTL pairs" value={stats.epi} loading={epi.loading} to="/data/epistatic" />
